@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Snake</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="canvas"></canvas>
+  <script src="render.js"></script><!-- defines canvas, ctx, draw() -->
+  <script src="input.js"></script><!-- attaches keyboard + touch listeners -->
+  <script src="game.js"></script> <!-- state, loop, boot -->
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>Cricket ID Login</title>
+</head>
+<body>
+
+<h2>Login</h2>
+
+<input type="text" placeholder="Enter ID"><br><br>
+<input type="password" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<script>
+function login() {
+  alert("Login system banane ke liye backend chahiye!");
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+<title>Khodiyar Cricket ID</title>
+</head>
+<body style="text-align:center;">
+
+<h1>Welcome to Khodiyar Cricket ID</h1>
+
+<h3>Login</h3>
+
+<input type="text" placeholder="Enter ID"><br><br>
+<input type="password" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<script>
+function login() {
+  alert("Khodiyar ID Login System Coming Soon!");
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+  <title>Khodiyar Login</title>
+</head>
+<body>
+
+<h2>Khodiyar Cricket ID</h2>
+
+<input type="email" id="email" placeholder="Enter Email"><br><br>
+<input type="password" id="password" placeholder="Password"><br><br>
+
+<button onclick="signup()">Sign Up</button>
+<button onclick="login()">Login</button>
+
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+
+<script>
+var firebaseConfig = {
+  apiKey: "YOUR_API_KEY",
+  authDomain: "YOUR_PROJECT.firebaseapp.com",
+};
+firebase.initializeApp(firebaseConfig);
+
+function signup() {
+  var email = document.getElementById("email").value;
+  var password = document.getElementById("password").value;
+
+  firebase.auth().createUserWithEmailAndPassword(email, password)
+  .then(() => alert("Account Created"))
+  .catch(err => alert(err.message));
+}
+
+function login() {
+  var email = document.getElementById("email").value;
+  var password = document.getElementById("password").value;
+
+  firebase.auth().signInWithEmailAndPassword(email, password)
+  .then(() => alert("Login Success"))
+  .catch(err => alert(err.message));
+}
+</script>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+  <title>Khodiyar Login</title>
+</head>
+<body style="text-align:center;">
+
+<h2>Khodiyar Cricket ID</h2>
+
+<input type="text" id="id" placeholder="Enter ID"><br><br>
+<input type="password" id="pass" placeholder="Password"><br><br>
+
+<button onclick="login()">Login</button>
+
+<script>
+function login() {
+  var id = document.getElementById("id").value;
+  var pass = document.getElementById("pass").value;
+
+  // FIXED ID PASSWORD
+  if(id === "khodiyar" && pass === "12345") {
+    alert("Login Success ✅");
+  } else {
+    alert("Wrong ID or Password ❌");
+  }
+}
+</script>
+
+</body>
+</html><script>
+var users = [
+  {id: "khodiyar", pass: "12345"},
+  {id: "user1", pass: "11111"},
+  {id: "admin", pass: "99999"}
+];
+
+function login() {
+  var id = document.getElementById("id").value;
+  var pass = document.getElementById("pass").value;
+
+  var found = users.find(u => u.id === id && u.pass === pass);
+
+  if(found) {
+    alert("Login Success ✅");
+  } else {
+    alert("Wrong ID ❌");
+  }
+}
+</script>
+window.location.href = "home.html";
+<h1>Welcome Khodiyar User</h1>
+window.location.href = "home.html";
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Khodiyar Home</title>
+</head>
+<body style="text-align:center;">
+
+<h1>Welcome to Khodiyar Cricket ID 🎯</h1>
+
+<p>Login Successful</p>
+
+<button onclick="logout()">Logout</button>
+
+<script>
+function logout() {
+  window.location.href = "index.html";
+}
+</script>
+
+</body>
+</html>window.location.href = "home.html";
+function login() {
+  var id = document.getElementById("id").value;
+  var pass = document.getElementById("pass").value;
+
+  if(id === "khodiyar" && pass === "12345") {
+    alert("Login Success ✅");
+    window.location.href = "home.html";
+  } else {
+    alert("Wrong ID ❌");
+  }
+}<h2>Live Cricket Info (Demo)</h2>
+
+<p>Match: India vs Australia</p>
+<p>Score: 120/3 (15 overs)</p>
+
+<button onclick="logout()">Logout</button>localStorage.setItem("user", id);
+window.location.href = "home.html";
+<h2 id="welcome"></h2>
+
+<script>
+var user = localStorage.getItem("user");
+document.getElementById("welcome").innerHTML = "Welcome " + user;
+</script>
+<body style="text-align:center; background:black; color:white;">
+  
